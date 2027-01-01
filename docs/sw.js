@@ -1,5 +1,5 @@
 // Keeps the last pages on the phone, so the app opens without internet. New pages always come first when there is internet.
-const C = 'ssf-034ed81ae1';
+const C = 'ssf-9e4b58e17d';
 self.addEventListener('install', (e) => { self.skipWaiting(); });
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => x !== C).map((x) => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
