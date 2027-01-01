@@ -60,3 +60,4 @@ body{background:#F4F6F4}
 #app{position:absolute;left:0;top:-26px;right:0}
 #splash>div{margin-top:-10px}
 input,select,textarea{font-size:16px}
+@media(min-width:600px){body{background:#DDE6E1}#app{left:50%;right:auto;width:390px;margin-left:-195px;bottom:0;overflow:hidden;background:#F4F6F4;box-shadow:0 0 60px rgba(16,32,26,.16)}}
